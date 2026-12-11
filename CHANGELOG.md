@@ -2,6 +2,18 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## v0.12.3 - 2026-12-11
+#### Bug Fixes
+- (**deps**) bump the github-actions group - (bbdd819) - dependabot[bot]
+#### Documentation
+- (**agents**) say Dependabot PRs need common-repo apply before merge - (5866f44) - Michael Erps, *Claude Opus 5.5*
+#### Continuous Integration
+- (**dependabot**) bump GitHub Actions in the shipped src/ workflows - (f68df8d) - Michael Erps, *Claude Opus 5.5*
+#### Miscellaneous Chores
+- (**deps**) apply the src workflow bumps to the root workflows - (b6fa90c) - Michael Erps, *Claude Opus 5.5*
+
+- - -
+
 ## v0.12.2 - 2026-11-04
 #### Bug Fixes
 - (**ci**) pin the Validate job to common-repo v0.38.4 - (e37097e) - Devin AI, *Devin AI*
